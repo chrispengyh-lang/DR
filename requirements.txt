@@ -1,0 +1,4 @@
+pandas
+numpy
+pyarrow
+py7zr==0.20.0
